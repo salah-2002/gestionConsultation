@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.MainController">
+    <tabs>
+        <Tab text="Patients">
+            <VBox spacing="10" alignment="TOP_LEFT" style="-fx-padding: 10;">
+                <TableView fx:id="patientTable" prefHeight="200">
+                    <columns>
+                        <TableColumn fx:id="colNom" text="Nom" />
+                        <TableColumn fx:id="colPrenom" text="Prénom" />
+                        <TableColumn fx:id="colTelephone" text="Téléphone" />
+                    </columns>
+                </TableView>
+
+                <HBox spacing="10">
+                    <TextField fx:id="txtNom" promptText="Nom" />
+                    <TextField fx:id="txtPrenom" promptText="Prénom" />
+                    <TextField fx:id="txtTelephone" promptText="Téléphone" />
+                </HBox>
+
+                <HBox spacing="10">
+                    <Button text="Ajouter" onAction="#ajouterPatient" />
+                    <Button text="Modifier" onAction="#modifierPatient" />
+                    <Button text="Supprimer" onAction="#supprimerPatient" />
+                </HBox>
+            </VBox>
+        </Tab>
+    </tabs>
+</TabPane>
